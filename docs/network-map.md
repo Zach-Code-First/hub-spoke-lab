@@ -10,7 +10,7 @@ Region: West Europe (weu)
 | vnet-spoke2-test-weu-001 | 10.2.0.0/16 | snet-app 10.2.1.0/24 | hub |
 | vnet-spoke3-test-weu-001 | 10.3.0.0/16 | snet-app 10.3.1.0/24 (planned) | hub (planned) |
 
-Next free spoke address space: 10.4.0.0/16
+Next free spoke address space: 10.6.0.0/16 (10.3.0.0/16 and 10.4.0.0/16 are reserved for the security team)
 
 Name resolution
 
