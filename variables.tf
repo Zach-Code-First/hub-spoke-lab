@@ -36,6 +36,7 @@ variable "spokes" {
   type = map(object({
     address_space = list(string)
     subnets       = map(string)
+    enable_nsg    = optional(bool, false)
   }))
 }
 
