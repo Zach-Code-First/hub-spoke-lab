@@ -7,7 +7,10 @@ module "hub" {
   subnets             = var.hub.subnets
   location            = var.location
   resource_group_name = var.resource_group_name
-  tags                = local.tags
+  tags = merge(local.tags, {
+    change_source = "finance"
+  })
+
 }
 
 module "spoke" {
