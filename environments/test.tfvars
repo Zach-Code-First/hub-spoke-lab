@@ -23,10 +23,10 @@ spokes = {
     enable_nsg    = true
   }
 }
-  spoke4 = {
-    address_space = ["10.6.0.0/16"]
-    subnets = { workload = "10.6.1.0/24" }
-  }
+spoke4 = {
+  address_space = ["10.6.0.0/16"]
+  subnets       = { workload = "10.6.1.0/24" }
+}
 
 
 tags = {
