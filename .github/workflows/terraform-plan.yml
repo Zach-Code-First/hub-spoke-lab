@@ -19,7 +19,7 @@ env:
 
 jobs:
   plan:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, hub]
     timeout-minutes: 15
     steps:
       - name: Check out the code
